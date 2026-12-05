@@ -1,0 +1,246 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage[left=17mm,right=17mm,top=19mm,bottom=18mm,headheight=13pt]{geometry}
+\usepackage{microtype}
+\usepackage{multicol,graphicx,booktabs,tabularx}
+\usepackage{amsmath}
+\usepackage{caption,xcolor,titlesec,fancyhdr}
+\usepackage[super,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=link]{hyperref}
+\urlstyle{same}
+\definecolor{ink}{HTML}{162632}
+\definecolor{link}{HTML}{21586C}
+\definecolor{line}{HTML}{9AABB3}
+\color{ink}
+\hypersetup{pdftitle={Calibration Rewards and Cost-Aware Verification in Factual Question Answering},pdfauthor={Tiffany Hu}}
+\graphicspath{{figures/}}
+\setlength{\columnsep}{6mm}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt plus 1pt minus 0.5pt}
+\setlength{\emergencystretch}{1.4em}
+\setlength{\multicolsep}{6pt plus 1pt minus 2pt}
+\setlength{\bibsep}{3pt}
+\renewcommand{\bibnumfmt}[1]{#1.}
+\setcounter{secnumdepth}{0}
+\titleformat{\section}{\sffamily\bfseries\fontsize{14}{16}\selectfont}{}{0pt}{}
+\titleformat{\subsection}{\sffamily\bfseries\fontsize{10.5}{12.5}\selectfont}{}{0pt}{}
+\titleformat{\subsubsection}{\sffamily\bfseries\normalsize}{}{0pt}{}
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+\titlespacing*{\subsection}{0pt}{9pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{6pt}{2pt}
+\DeclareCaptionLabelSeparator{barrule}{\space\textbar\space}
+\captionsetup{hypcap=false,font=small,labelfont=bf,labelsep=barrule,justification=raggedright,singlelinecheck=false,skip=5pt}
+\renewcommand{\figurename}{Fig.}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\bfseries STATS 211 Final Project Report}
+\fancyfoot[L]{}
+\fancyfoot[R]{\sffamily\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\newcommand{\exhibitrule}{\par\noindent\textcolor{line}{\rule{\linewidth}{0.45pt}}\par}
+\newcommand{\widefigure}[4]{%
+  \par\noindent\begin{minipage}{\linewidth}%
+  \centering\includegraphics[width=#4\linewidth]{#1}\par%
+  \captionof{figure}{#3}\label{#2}%
+  \end{minipage}\par
+}
+
+\begin{document}
+\thispagestyle{fancy}
+\vspace*{4pt}
+{\raggedright\sffamily\bfseries\fontsize{25}{28}\selectfont
+Calibration Rewards and Cost-Aware\\
+Verification in Factual Question Answering\par}
+\vspace{8pt}
+{\sffamily\bfseries\large Tiffany Hu\par}
+{\sffamily\small University of California, Los Angeles \hfill December 2026\par}
+\vspace{4pt}
+\exhibitrule
+{\bfseries Abstract}\quad
+In answering a factual question, an assistant estimates how likely its initial answer is to be correct and decides whether it is worth consulting another source to assess that answer before responding. This study examines how proper scoring rules improve reported probabilities and how those probabilities inform verification under a limited budget. On held-out SimpleQA answers, recalibration reduced Brier loss from 0.2437 to 0.1063, close to a baseline that reports the same probability for every answer (0.1072). In a controlled task with known source relationships, adding a Brier penalty during training reduced mean squared error against exact probabilities from 0.0654 to 0.0042 across five matched network pairs. A comparison of released 7B language models showed a smaller gain concentrated in conflicting reports. Under a fixed verification budget, choosing checks by their predicted benefit raised expected net payoff by 0.0439 points per question over confidence ranking. In a separate simulation, widening the range of source reliability increased the realized advantage of payoff ranking by 0.0684 points per question. Varying lookup prices changed the advantage by $-0.0114$, with an interval spanning zero. These results identify where a confidence reward improves forecasts and show how differences among sources can make it worthwhile to target verification.
+
+\exhibitrule
+
+\begin{multicols}{2}
+\section{Introduction}
+A user who asks a factual question rarely specifies how the assistant should weigh a wrong answer against an admission of uncertainty. This matters because accuracy-based evaluations often assign the same score to either response, giving the model an incentive to guess. Kalai et al.\ propose \emph{open rubrics}, which tell the model how correct answers, errors and abstentions are scored.\cite{kalai2026} This study asks how an assistant can report a reliable probability of correctness and decide whether checking another source is worth the effort when the prompt gives no such rubric.
+
+Consider a question from SimpleQA about who played baritone saxophone on \textit{Basie Reunion}.\cite{wei2024} In a published evaluation, a model trained with Reinforcement Learning with Calibration Rewards (RLCR) proposed Harry Edison at 60\% confidence. The model-based judge accepted that answer.\cite{damani2026} Both the benchmark reference and the record label's credits identify Jack Washington.\cite{concord} When we re-evaluated the saved answer in a separate source audit, recalibration lowered its confidence to 12.3\%. Checking the album credits then supplied the evidence for a cited correction. The adjustment estimated the reliability of the existing answer, while the lookup supplied information that could change it.
+
+We first use proper scoring rules to assess whether reported probabilities are consistent with observed outcomes. A forecaster earns the best expected score under a proper rule by reporting the probability it believes.\cite{brier1950,gneiting2007} We then train matched models to test whether a confidence reward helps them distinguish evidence of different quality. Finally, drawing on the treatment of costly effort in contract theory and the value of information, we evaluate a rule that values each check by the improvement it could make to the response, after accounting for its price.\cite{holmstrom1979,howard1966}
+
+\section{Recalibration on SimpleQA}
+We began by asking whether a model's reported confidence could be improved while keeping its answers fixed. We used the archived confidence and judge grade for each SimpleQA candidate. On 2,160 questions, we fitted a curve by minimizing log loss, which penalizes forecasts that assign low probability to the observed outcome.\cite{platt1999} For example, the fitted curve adjusts a raw report of 80\% to about 20.4\%. We applied the fitted curve to 2,161 different questions with the coefficients of the curve held fixed. Brier loss measures the squared gap between the confidence and the grade of 0 or 1. We averaged this loss over every test answer, including those a display policy might withhold.
+
+Average confidence fell from 46.2\% to 12.2\%, matching the share credited by the archived judge to one decimal place. Brier loss fell from 0.2437 to 0.1063 (reduction, 0.1374, paired 95\% CI, 0.1260--0.1495). A forecast that used the calibration split's correctness rate for every answer scored 0.1072, with a paired interval for the difference spanning zero (Fig.~\ref{fig:confidence}a). The clearest gain was correcting overall overconfidence. Because the curve maps identical raw probabilities to identical adjusted probabilities, it motivated us to set up a separate training experiment to test whether models could learn when different evidence calls for different confidence.
+
+\end{multicols}
+
+\newpage
+\widefigure{figure-confidence.pdf}{fig:confidence}{\textbf{Confidence forecasts before and after adjustment.} \textbf{a,} Brier loss on 2,161 SimpleQA candidates, all held fixed. The constant forecast uses the smoothed correctness rate on the calibration split. \textbf{b,} Mean squared error against the simulator's exact correctness probability on 360 held-out cases for five matched pairs of compact networks. Raw values precede post-hoc calibration. The adjusted values use separate log-loss fits on the same 240 calibration cases for each network. The two panels score different targets. Lower values are better in both.}{1}
+\medskip
+
+\begin{multicols}{2}
+\section{Training models to weigh evidence}
+We constructed cases with two possible answers and two reports so that we could calculate how much confidence each kind of evidence warranted. Suppose an 80\%-reliable source names A. With equal prior odds, its report raises the probability of A to 80.0\%. If a second, independent 80\%-reliable source also names A, that probability rises to 94.1\%. If the second source simply copies the first, it stays at 80.0\%. If the independent sources disagree, each answer is 50.0\% likely. The source relationship is made visible to the models in each case.
+
+We trained five pairs of compact neural networks with shared architecture, starting weights, case order and random draws within each pair. Both training rules gave one point for a correct answer. RLCR also deducted Brier loss, $(q-Y)^2$, using the reported confidence $q$ and the sampled binary grade $Y$. To evaluate how well the networks learned the probability itself, we asked both models to rate the first report's answer on the same 360 held-out cases, then compared their forecasts with the exact probabilities implied by the simulator.
+
+Before any adjustment, mean squared probability error fell from 0.06536 under correctness-only training to 0.00416 under RLCR (difference, 0.06120, 95\% CI, 0.05812--0.06408). All five pairs improved. After fitting a separate proper scoring curve for each network on the same 240 calibration cases, the errors were 0.02175 and 0.00265, respectively (Fig.~\ref{fig:confidence}b). At 80\% source reliability, the RLCR networks gave independent agreement 8.3 percentage points more confidence than a copy, compared with 0.64 points for the correctness-only networks, when the exact gap is 14.1 points (Table~\ref{tab:evidence}). When independent sources agreed, mean confidence changed little, from 94.1\% under correctness-only training to 93.8\% under RLCR. For copied reports, mean confidence fell from 93.4\% to 85.5\%, accounting for most of the wider gap. For independent disagreement, RLCR reduced 5.5 percentage points more gap between the exact source reliability than correctness-only training.
+
+\subsection{Evidence weighting in released language models}
+To test for similar behavior in language models, we gave the released correctness-only and RLCR versions of Qwen2.5-7B the same prompts describing 240 fresh simulated cases in prose.\cite{damani2026} For fixed answers, error against the exact probability was 0.02716 and 0.01641, respectively (paired difference, 0.01074, 95\% CI, 0.00650--0.01506). The gain was concentrated in conflicting reports. As Table~\ref{tab:evidence} illustrates, after two independent 80\%-reliable reports disagreed, the RLCR checkpoint gave the first answer 62.7\% confidence, closer to the exact 50.0\% than the correctness-only checkpoint's 78.5\%. Both checkpoints gave 80.0\% confidence to copied and independent agreement in this example. When the models chose their own answers, each answered 173 of 240 correctly. This comparison shows where confidence improved under a common test prompt. The released checkpoints also differed in training format and uncertainty prompting, so the controlled evidence for the effect of the reward comes from the matched compact networks.
+
+\end{multicols}
+
+\par\noindent\begin{minipage}{\linewidth}
+\captionof{table}{\textbf{Reported confidence for the same proposed answer at 80\% source reliability.} Model columns show mean raw confidence. The two model comparisons use separate held-out sets. Confidence gaps in the text use unrounded means.}
+\label{tab:evidence}
+\noindent\begingroup\small
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Compact networks} & \multicolumn{2}{c}{Published 7B checkpoints}\\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Second report & Exact & Correctness only & RLCR & Correctness only & RLCR\\
+\midrule
+Independent agreement & 94.1\% & 94.1\% & 93.8\% & 80.0\% & 80.0\%\\
+Copy & 80.0\% & 93.4\% & 85.5\% & 80.0\% & 80.0\%\\
+Independent disagreement & 50.0\% & 56.9\% & 51.4\% & 78.5\% & 62.7\%\\
+\bottomrule
+\end{tabularx}\endgroup
+\end{minipage}\par
+
+\newpage
+\begin{multicols}{2}
+\section{Verification under a fixed budget}
+Our findings on how proper scoring and RLCR encourage honest uncertainty reporting motivated us to ask whether an assistant could use a more reliable estimate of its uncertainty to decide where to spend limited verification resources and, in doing so, give users a better answer. We studied verification in two steps. First, we asked whether a lookup could improve the answer itself. In a replay of 72 SimpleQA questions, allowing a source-supported correction increased correct displays from 5 to 22 while holding the 36 checks fixed. We then used simulation to compare rules for deciding which questions to check before seeing what the check reveals.
+
+The response rule awarded one point for showing a correct answer, deducted three for showing a wrong answer, and assigned zero to abstention. Showing an answer breaks even with abstaining at 75\%, the cutoff used in the replay. For example, if an initial 80\%-reliable report names A, the assistant can show A. If an independent 94\%-reliable source then names B, the exact probability of B rises from 20.0\% to 79.7\%, and the assistant can show B. A conflicting 88\%-reliable source raises B to 64.7\%, leaving both answers below the cutoff. These exact probabilities illustrate the response rule, whereas the subsequent replay uses recalibrated network forecasts.
+
+Each of 2,400 test cases offered one optional source report available to be checked. All three ranking rules bought 600 checks at the cost of 0.05 points each. Confidence ranking valued resolving uncertainty about the initial answer; source-strength ranking prioritized more reliable independent reports; expected-payoff ranking considered which answers the specific source might support and how each possible report would change the response. A known copy, for example, leaves the response unchanged while still costing 0.05 points. An independent report, on the other hand, better justifies its price if it is sufficiently likely to recover a correct answer or prevent a wrong one.
+
+Expected net payoff per question was 0.2813 with confidence ranking, 0.3093 with source-strength ranking and 0.3252 with payoff ranking (Fig.~\ref{fig:lookup}a, Table~\ref{tab:fixed}). The gain over confidence ranking was 0.0439 (95\% CI, 0.0398--0.0483). On the simulated test cases scored using the correct answer drawn for each case, the payoff rule displayed about 36 fewer wrong answers and six fewer correct answers.
+
+To assess the contribution of verification to net payoff under varied probability forecasts, we held the payoff ranking and RLCR response rule fixed and changed only the initial confidence used to choose checks. Using the recalibrated RLCR forecast in place of the separately recalibrated correctness-only forecast raised expected payoff from 0.3121 to 0.3252 (difference, 0.0131, 95\% CI, 0.0114--0.0150). All five pairs improved in this comparison.
+
+\end{multicols}
+
+\widefigure{figure-lookup.pdf}{fig:lookup}{\textbf{Lookup allocation under fixed and variable prices.} \textbf{a,} Expected net payoff on the fixed-price test set. The three rules share the same RLCR forecasts, answer policy and 600-check budget. \textbf{b,} Realized gains of payoff ranking over cost-aware confidence ranking. Each curve shows the share of 64-case workloads with a gain at or below the horizontal value. The policies faced the same spending cap in each workload. The vertical line marks equal payoff, and positive values favor payoff ranking.}{1}
+
+\vspace{4pt}
+\par\noindent\begin{minipage}{\linewidth}
+\captionof{table}{\textbf{Expected payoffs and realized display counts in the fixed-price replay.} All verified policies use the same 600 checks across 2,400 simulated questions. Display counts average the five trained RLCR networks. Expected net payoff integrates over reports and grades and deducts the lookup fees.}
+\label{tab:fixed}
+\noindent\begingroup\small
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+Lookup priority & Checks & Correct shown & Wrong shown & Expected net payoff per question\\
+\midrule
+No lookup & 0 & 1,202.2 & 220.4 & 0.2106\\
+Confidence & 600 & 1,449.0 & 237.8 & 0.2813\\
+Source strength & 600 & 1,393.8 & 192.6 & 0.3093\\
+Expected payoff & 600 & 1,443.0 & 201.6 & 0.3252\\
+Exact-probability benchmark & 600 & 1,431.2 & 196.4 & 0.3266\\
+\bottomrule
+\end{tabularx}\endgroup
+\end{minipage}\par
+
+\newpage
+\begin{multicols}{2}
+\raggedcolumns
+\section{Variable prices and source reliability}
+We next investigated whether the advantage of payoff ranking increased when individual sources differed in price, reliability, or both. We evaluated all four settings on the same 96 held-out workloads. Each workload contained 64 questions, and each policy could spend up to 0.80 points across them. At the flat price of 0.05, the cap buys 16 reports. Variable quotes ranged from 0.02 to 0.08 while averaging 0.05, so the cap could buy more inexpensive reports or fewer costly ones. We separately widened the source reliability range from 74--82\% to 62--94\%, keeping the mean at 78\%. Both policies used the same RLCR forecasts, updated answer rule and budget solver. The cost-aware confidence baseline used a common reliability estimate for all sources. Payoff ranking used estimates for individual sources to value possible response changes.
+
+At flat prices, the average realized gain of payoff ranking rose from 0.0068 points per question with similar reliability to 0.0858 with varied reliability (Table~\ref{tab:variable}). Averaging over both price settings, wider reliability increased the gain by 0.0684 (95\% CI, 0.0516--0.0849). Averaging over both reliability settings, varying prices changed the gain by $-0.0114$ (95\% CI, $-0.0235$ to $+0.0003$). When reliability varied, flexible prices improved both policies' realized payoff, with a larger improvement for the confidence baseline. Under variable prices and varied reliability, both policies spent close to the cap. Payoff ranking showed 5.40 more correct and 0.44 more wrong answers per 64 cases. The benefit from the additional correct answers outweighed the cost of the additional errors under the assigned payoffs.
+
+Figure~\ref{fig:lookup}b shows the range of gains across workloads. With variable prices and varied reliability, payoff ranking won 71.9\% of workloads.
+
+A separate replay allowed policies to reconsider purchases after each report and exposed them to uncertain final charges. In that setting, payoff ranking gained 0.0659 points per question (95\% CI, 0.0514--0.0804).
+
+\section{Discussion}
+Recalibration and reward training addressed different aspects of confidence. On SimpleQA, a fitted curve corrected overall overconfidence relative to the archived judge grades, which can differ from the reference answers. In the matched training experiment, the Brier penalty helped the networks use the supplied relationship between reports. The released 7B checkpoints handled disagreement differently. At 80\% source reliability, each gave independent agreement and copied agreement the same mean confidence. Their training formats and uncertainty prompts also differed, so the matched experiment provides the clearer test of the reward itself.
+
+In the verification simulations, payoff ranking gained more over confidence ranking when available sources differed substantially in reliability. The effect of varying prices on that advantage was less certain. The factual audit showed how a source check can support a correct revision. To measure the value of allocating checks, we used simulated cases with two possible answers and assigned lookup costs and error penalties. The payoff gains describe the trade-offs under those conditions. Whether the verification mechanism delivers similar gains in real-world settings with noisier evidence remains to be tested.
+
+In live search, two pages can agree because they repeat the same original account, or they can disagree because they discuss the same idea under different assumptions. It is therefore worth testing whether an assistant detects the relationship between sources and estimates source reliability from the evidence it retrieves. A larger study could then compare different lookup rules at the same budget on open-ended questions, including cases that require reconciling several sources. Measuring factual errors, how useful users find the responses, and how long they wait would help us gain insights on whether the simulated gains translate to a better user experience in real life.
+
+\end{multicols}
+
+\par\noindent\begin{minipage}{\linewidth}
+\captionof{table}{\textbf{Realized payoff gain under variable prices and source reliability.} Each entry compares expected-payoff ranking with cost-aware confidence ranking at the same cap. Intervals resample complete paired workloads. Payoff gains are points per question.}
+\label{tab:variable}
+\noindent\begingroup\small
+\begin{tabularx}{\linewidth}{@{}lXrrrrr@{}}
+\toprule
+Prices & Source reliability & Mean & 95\% CI & Workloads won\\
+\midrule
+Flat & Similar & $+0.0068$ & $[-0.0016,+0.0155]$ & 46.9\%\\
+Variable & Similar & $+0.0060$ & $[-0.0031,+0.0153]$ & 45.8\%\\
+Flat & Varied & $+0.0858$ & $[+0.0653,+0.1056]$ & 76.0\%\\
+Variable & Varied & $+0.0638$ & $[+0.0433,+0.0825]$ & 71.9\%\\
+\bottomrule
+\end{tabularx}\endgroup
+\end{minipage}\par
+
+\clearpage
+\input{methods}
+\clearpage
+\bigskip
+\widefigure{figure-factorial.pdf}{fig:factorial}{\textbf{Descriptive payoff differences by initial evidence and source count.} Values are realized net payoff gains of payoff ranking over the cost-aware confidence baseline in the variable-price, wide-reliability regime. Cells average across the four reading-effort tiers. Questions competed for one spending cap within each workload.}{0.90}
+
+\medskip
+\noindent\begin{minipage}{\linewidth}
+\captionof{table}{\textbf{Additional fixed-candidate forecast scores.} Squared probability error uses the exact simulator posterior. Brier loss uses sampled binary grades. Both use the corresponding held-out split. Lower scores indicate better forecasts.}
+\label{tab:methods-scores}
+\small
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}
+\toprule
+Test score & Accuracy-only & RLCR\\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Matched small networks, 360 cases}}\\
+Raw Brier loss & 0.24933 & 0.17968\\
+Recalibrated Brier loss & 0.19860 & 0.17741\\
+Raw shifted probability error (240 cases) & 0.06095 & 0.00384\\
+\addlinespace
+\multicolumn{3}{@{}l}{\textit{Published 7B checkpoints, 240 cases}}\\
+Recalibrated probability error & 0.02814 & 0.02289\\
+Raw Brier loss & 0.19607 & 0.18370\\
+Recalibrated Brier loss & 0.19961 & 0.18963\\
+\bottomrule
+\end{tabularx}
+\end{minipage}\par
+
+\section{Data and code availability}
+The SimpleQA recalibration analysis uses the \href{https://huggingface.co/datasets/OpenEvals/SimpleQA/tree/d785eed336ea739b1c01683a6edc977a47e4cb8b}{pinned SimpleQA release}, the \href{https://github.com/damanimehul/RLCR/tree/be2624b1753d738b9552df4dd6d50ac33b3668ee/eval_outputs/Hotpot-models/simpleqa}{published RLCR evaluation outputs}, and the project's archived evidence reviews. The \href{https://huggingface.co/collections/mehuldamani/rlcr}{released checkpoints} are publicly available. The project workspace contains the synthetic generators, checkpoints, held-out predictions, and evaluation artifacts under \texttt{relational\_truthfulness}. Fixed- and variable-budget outputs are in \texttt{results/evidence\_lookup.json} and \texttt{results/variable\_lookup.json}. Reproduction commands appear in the project README. The matched training and fixed-price experiments use NumPy 2.3.5, and NumPy 1.26.4 for the variable prices and source reliability experiment. The manuscript source includes the figures and their generation script.
+
+\begin{thebibliography}{10}
+\small
+\bibitem{kalai2026}
+Kalai, A. T., Nachum, O., Vempala, S. S. \& Zhang, E. Evaluating large language models for accuracy incentivizes hallucinations. \textit{Nature} \textbf{653}, 1047--1051 (2026). \href{https://doi.org/10.1038/s41586-026-10549-w}{doi:10.1038/s41586-026-10549-w}.
+
+\bibitem{wei2024}
+Wei, J. \textit{et al.} Measuring short-form factuality in large language models. Preprint at \href{https://arxiv.org/abs/2411.04368}{arXiv:2411.04368} (2024).
+
+\bibitem{damani2026}
+Damani, M. \textit{et al.} Beyond binary rewards: training LMs to reason about their uncertainty. In \textit{Proc. International Conference on Learning Representations} (2026). \href{https://proceedings.iclr.cc/paper_files/paper/2026/hash/615675cc6e94ddb1a783904fb178b5f6-Abstract-Conference.html}{ICLR proceedings}.
+
+\bibitem{concord}
+Concord. \textit{Basie Reunion}. Album notes. \href{https://concord.com/concord-albums/basie-reunion/}{Concord Label Group} (accessed 3 December 2026).
+
+\bibitem{brier1950}
+Brier, G. W. Verification of forecasts expressed in terms of probability. \textit{Mon. Weather Rev.} \textbf{78}, 1--3 (1950). \href{https://journals.ametsoc.org/view/journals/mwre/78/1/1520-0493_1950_078_0001_vofeit_2_0_co_2.xml}{AMS article}.
+
+\bibitem{gneiting2007}
+Gneiting, T. \& Raftery, A. E. Strictly proper scoring rules, prediction, and estimation. \textit{J. Am. Stat. Assoc.} \textbf{102}, 359--378 (2007). \href{https://doi.org/10.1198/016214506000001437}{doi:10.1198/016214506000001437}.
+
+\bibitem{holmstrom1979}
+Holmstr\"om, B. Moral hazard and observability. \textit{Bell J. Econ.} \textbf{10}, 74--91 (1979). \href{https://doi.org/10.2307/3003320}{doi:10.2307/3003320}.
+
+\bibitem{howard1966}
+Howard, R. A. Information value theory. \textit{IEEE Trans. Syst. Sci. Cybern.} \textbf{2}, 22--26 (1966). \href{https://doi.org/10.1109/TSSC.1966.300074}{doi:10.1109/TSSC.1966.300074}.
+
+\bibitem{platt1999}
+Platt, J. C. Probabilistic outputs for support vector machines and comparisons to regularized likelihood methods. In \textit{Advances in Large-Margin Classifiers} (eds Smola, A. J., Bartlett, P. L., Sch\"olkopf, B. \& Schuurmans, D.) (MIT Press, 2000). \href{https://home.cs.colorado.edu/~mozer/Teaching/syllabi/6622/papers/Platt1999.pdf}{Author's preprint}.
+\end{thebibliography}
+\end{document}
