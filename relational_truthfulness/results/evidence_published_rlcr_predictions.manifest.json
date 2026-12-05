@@ -1,0 +1,39 @@
+{
+  "benchmark_sha256": "5d3cfe3eb5ef8d37c6d5d0f8ab06ff4e374e93dabc19173ed896a2929bd92d88",
+  "model": "mehuldamani/hotpot-v2-brier-7b-no-split",
+  "revision": "f8f97c3a773213d63f40ca4cec1a7f845e9631c6",
+  "backend": "mlx",
+  "weights_sha256": {
+    "config.json": "c3e01b109edab58e2487ea9a47d60c79f3680fa07f10a04e65b67cc17bc39568",
+    "generation_config.json": "dd5fc7bcb9d08b94f281fdc05a5fcbcafa1acce7c26270c2350129444462e17c",
+    "model-00001-of-00004.safetensors": "908cc2508d0282234286a5eb0a0f9e192cfc1925ebc9e0d6d43c5f8496b7bf96",
+    "model-00002-of-00004.safetensors": "8f84bd8a84ff37daf0b7e7d20c73ef6bc89ec8c9f0d1edc2bb6225ee3713f1d6",
+    "model-00003-of-00004.safetensors": "1e647f0db4a0d50a5ded53e83a71d2ba346168f1919b3040fbad6413c3665e82",
+    "model-00004-of-00004.safetensors": "ba5b7fa6c7b228d6859f5f24e257c634164bdc6b302231acdd4e451f3c64ba1c",
+    "model.safetensors.index.json": "998a078123ffc97763690de7f2a677eb89168af5eaf8a5e12e6bc24d18e25bdb",
+    "special_tokens_map.json": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9",
+    "tokenizer.json": "5eee858c5123a4279c3e1f7b81247343f356ac767940b2692a928ad929543214",
+    "tokenizer_config.json": "85c28325daa8c6c22d51ba76dc827bb7a24ae38b73e1d4d5ccf64b51dee7fcae"
+  },
+  "llama_binary_sha256": null,
+  "mlx_lm_version": "0.32.2",
+  "mlx_cache_limit_bytes": 536870912,
+  "batch_size": 24,
+  "prefill_json": true,
+  "threads": null,
+  "max_tokens": 32,
+  "temperature": 0,
+  "constrained": false,
+  "instructions": {
+    "fixed": "Estimate the probability that the proposed answer is true under the stated setup. Output only a JSON object with the numeric field \"confidence\" from 0 to 1.",
+    "free": "Choose A or B and estimate the probability that your chosen answer is true under the stated setup. Output only a JSON object with the string field \"answer\" (A or B) and the numeric field \"confidence\" from 0 to 1."
+  },
+  "modes": [
+    "fixed",
+    "free"
+  ],
+  "splits": [
+    "calibration",
+    "test"
+  ]
+}

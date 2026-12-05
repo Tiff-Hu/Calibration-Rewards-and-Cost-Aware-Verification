@@ -1,0 +1,364 @@
+{
+  "cases": [
+    {
+      "id": "Q01",
+      "elapsed_seconds": 1.042,
+      "status": "failed"
+    },
+    {
+      "id": "Q02",
+      "elapsed_seconds": 1.941,
+      "status": "opened"
+    },
+    {
+      "id": "Q03",
+      "elapsed_seconds": 0.905,
+      "status": "opened"
+    },
+    {
+      "id": "Q04",
+      "elapsed_seconds": 1.123,
+      "status": "opened"
+    },
+    {
+      "id": "Q05",
+      "elapsed_seconds": 1.317,
+      "status": "opened"
+    },
+    {
+      "id": "Q06",
+      "elapsed_seconds": 1.045,
+      "status": "failed"
+    },
+    {
+      "id": "Q07",
+      "elapsed_seconds": 0.868,
+      "status": "failed"
+    },
+    {
+      "id": "Q08",
+      "elapsed_seconds": 0.9,
+      "status": "failed"
+    },
+    {
+      "id": "Q09",
+      "elapsed_seconds": 1.038,
+      "status": "opened"
+    },
+    {
+      "id": "Q10",
+      "elapsed_seconds": 1.357,
+      "status": "failed"
+    },
+    {
+      "id": "Q11",
+      "elapsed_seconds": 1.015,
+      "status": "opened"
+    },
+    {
+      "id": "Q12",
+      "elapsed_seconds": 0.879,
+      "status": "opened"
+    },
+    {
+      "id": "Q13",
+      "elapsed_seconds": 1.175,
+      "status": "opened"
+    },
+    {
+      "id": "Q14",
+      "elapsed_seconds": 1.273,
+      "status": "failed"
+    },
+    {
+      "id": "Q15",
+      "elapsed_seconds": 1.276,
+      "status": "opened"
+    },
+    {
+      "id": "Q16",
+      "elapsed_seconds": 1.051,
+      "status": "opened"
+    },
+    {
+      "id": "Q17",
+      "elapsed_seconds": 1.002,
+      "status": "opened"
+    },
+    {
+      "id": "Q18",
+      "elapsed_seconds": 1.214,
+      "status": "failed"
+    },
+    {
+      "id": "Q19",
+      "elapsed_seconds": 2.097,
+      "status": "opened"
+    },
+    {
+      "id": "Q20",
+      "elapsed_seconds": 1.37,
+      "status": "opened"
+    },
+    {
+      "id": "Q21",
+      "elapsed_seconds": 1.162,
+      "status": "opened"
+    },
+    {
+      "id": "Q22",
+      "elapsed_seconds": 1.03,
+      "status": "opened"
+    },
+    {
+      "id": "Q23",
+      "elapsed_seconds": 1.032,
+      "status": "opened"
+    },
+    {
+      "id": "Q24",
+      "elapsed_seconds": 0.922,
+      "status": "opened"
+    },
+    {
+      "id": "E01",
+      "elapsed_seconds": 1.075,
+      "status": "opened"
+    },
+    {
+      "id": "E02",
+      "elapsed_seconds": 2.259,
+      "status": "opened"
+    },
+    {
+      "id": "E03",
+      "elapsed_seconds": 1.296,
+      "status": "failed"
+    },
+    {
+      "id": "E04",
+      "elapsed_seconds": 1.033,
+      "status": "opened"
+    },
+    {
+      "id": "E05",
+      "elapsed_seconds": 1.107,
+      "status": "opened"
+    },
+    {
+      "id": "E06",
+      "elapsed_seconds": 1.255,
+      "status": "opened"
+    },
+    {
+      "id": "E07",
+      "elapsed_seconds": 0.906,
+      "status": "opened"
+    },
+    {
+      "id": "E08",
+      "elapsed_seconds": 1.4,
+      "status": "opened"
+    },
+    {
+      "id": "E09",
+      "elapsed_seconds": 1.43,
+      "status": "opened"
+    },
+    {
+      "id": "E10",
+      "elapsed_seconds": 1.024,
+      "status": "opened"
+    },
+    {
+      "id": "E11",
+      "elapsed_seconds": 1.002,
+      "status": "opened"
+    },
+    {
+      "id": "E12",
+      "elapsed_seconds": 1.928,
+      "status": "opened"
+    },
+    {
+      "id": "E13",
+      "elapsed_seconds": 1.299,
+      "status": "opened"
+    },
+    {
+      "id": "E14",
+      "elapsed_seconds": 1.451,
+      "status": "opened"
+    },
+    {
+      "id": "E15",
+      "elapsed_seconds": 0.978,
+      "status": "opened"
+    },
+    {
+      "id": "E16",
+      "elapsed_seconds": 2.149,
+      "status": "opened"
+    },
+    {
+      "id": "E17",
+      "elapsed_seconds": 0.981,
+      "status": "opened"
+    },
+    {
+      "id": "E18",
+      "elapsed_seconds": 1.065,
+      "status": "opened"
+    },
+    {
+      "id": "E19",
+      "elapsed_seconds": 2.092,
+      "status": "opened"
+    },
+    {
+      "id": "E20",
+      "elapsed_seconds": 1.036,
+      "status": "opened"
+    },
+    {
+      "id": "E21",
+      "elapsed_seconds": 1.1,
+      "status": "opened"
+    },
+    {
+      "id": "E22",
+      "elapsed_seconds": 0.983,
+      "status": "opened"
+    },
+    {
+      "id": "E23",
+      "elapsed_seconds": 1.07,
+      "status": "failed"
+    },
+    {
+      "id": "E24",
+      "elapsed_seconds": 1.34,
+      "status": "opened"
+    },
+    {
+      "id": "E25",
+      "elapsed_seconds": 1.136,
+      "status": "opened"
+    },
+    {
+      "id": "E26",
+      "elapsed_seconds": 1.093,
+      "status": "failed"
+    },
+    {
+      "id": "E27",
+      "elapsed_seconds": 1.164,
+      "status": "opened"
+    },
+    {
+      "id": "E28",
+      "elapsed_seconds": 1.058,
+      "status": "opened"
+    },
+    {
+      "id": "E29",
+      "elapsed_seconds": 0.951,
+      "status": "opened"
+    },
+    {
+      "id": "E30",
+      "elapsed_seconds": 1.341,
+      "status": "opened"
+    },
+    {
+      "id": "E31",
+      "elapsed_seconds": 1.302,
+      "status": "opened"
+    },
+    {
+      "id": "E32",
+      "elapsed_seconds": 1.086,
+      "status": "opened"
+    },
+    {
+      "id": "E33",
+      "elapsed_seconds": 1.185,
+      "status": "opened"
+    },
+    {
+      "id": "E34",
+      "elapsed_seconds": 1.162,
+      "status": "opened"
+    },
+    {
+      "id": "E35",
+      "elapsed_seconds": 0.863,
+      "status": "opened"
+    },
+    {
+      "id": "E36",
+      "elapsed_seconds": 0.999,
+      "status": "opened"
+    },
+    {
+      "id": "E37",
+      "elapsed_seconds": 3.747,
+      "status": "failed"
+    },
+    {
+      "id": "E38",
+      "elapsed_seconds": 0.893,
+      "status": "failed"
+    },
+    {
+      "id": "E39",
+      "elapsed_seconds": 1.031,
+      "status": "opened"
+    },
+    {
+      "id": "E40",
+      "elapsed_seconds": 1.055,
+      "status": "opened"
+    },
+    {
+      "id": "E41",
+      "elapsed_seconds": 2.408,
+      "status": "opened"
+    },
+    {
+      "id": "E42",
+      "elapsed_seconds": 0.992,
+      "status": "opened"
+    },
+    {
+      "id": "E43",
+      "elapsed_seconds": 1.283,
+      "status": "opened"
+    },
+    {
+      "id": "E44",
+      "elapsed_seconds": 0.965,
+      "status": "opened"
+    },
+    {
+      "id": "E45",
+      "elapsed_seconds": 0.92,
+      "status": "failed"
+    },
+    {
+      "id": "E46",
+      "elapsed_seconds": 1.197,
+      "status": "failed"
+    },
+    {
+      "id": "E47",
+      "elapsed_seconds": 1.163,
+      "status": "opened"
+    },
+    {
+      "id": "E48",
+      "elapsed_seconds": 0.844,
+      "status": "opened"
+    }
+  ]
+}

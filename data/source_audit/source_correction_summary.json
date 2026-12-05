@@ -1,0 +1,94 @@
+{
+  "questions": 72,
+  "cutoff": 0.15,
+  "lookup_fractions": {
+    "0.5": {
+      "always_answer": {
+        "checks": 0,
+        "correct_shown": 14,
+        "wrong_shown": 58,
+        "withheld": 0,
+        "replacements_shown": 0
+      },
+      "raw_cutoff_no_check": {
+        "checks": 0,
+        "correct_shown": 14,
+        "wrong_shown": 56,
+        "withheld": 2,
+        "replacements_shown": 0
+      },
+      "calibrated_cutoff_no_check": {
+        "checks": 0,
+        "correct_shown": 1,
+        "wrong_shown": 3,
+        "withheld": 68,
+        "replacements_shown": 0
+      },
+      "uniform_random_check": {
+        "checks": 36,
+        "correct_shown": 25,
+        "wrong_shown": 3,
+        "withheld": 44,
+        "replacements_shown": 20
+      },
+      "targeted_check": {
+        "checks": 36,
+        "correct_shown": 22,
+        "wrong_shown": 4,
+        "withheld": 46,
+        "replacements_shown": 18
+      },
+      "targeted_check_without_replacements": {
+        "checks": 36,
+        "correct_shown": 5,
+        "wrong_shown": 3,
+        "withheld": 64,
+        "replacements_shown": 0
+      }
+    },
+    "0.25": {
+      "always_answer": {
+        "checks": 0,
+        "correct_shown": 14,
+        "wrong_shown": 58,
+        "withheld": 0,
+        "replacements_shown": 0
+      },
+      "raw_cutoff_no_check": {
+        "checks": 0,
+        "correct_shown": 14,
+        "wrong_shown": 56,
+        "withheld": 2,
+        "replacements_shown": 0
+      },
+      "calibrated_cutoff_no_check": {
+        "checks": 0,
+        "correct_shown": 1,
+        "wrong_shown": 3,
+        "withheld": 68,
+        "replacements_shown": 0
+      },
+      "uniform_random_check": {
+        "checks": 18,
+        "correct_shown": 15,
+        "wrong_shown": 3,
+        "withheld": 54,
+        "replacements_shown": 9
+      },
+      "targeted_check": {
+        "checks": 18,
+        "correct_shown": 10,
+        "wrong_shown": 3,
+        "withheld": 59,
+        "replacements_shown": 6
+      },
+      "targeted_check_without_replacements": {
+        "checks": 18,
+        "correct_shown": 4,
+        "wrong_shown": 3,
+        "withheld": 65,
+        "replacements_shown": 0
+      }
+    }
+  }
+}

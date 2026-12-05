@@ -1,0 +1,295 @@
+{
+  "inputs_sha256": {
+    "database": "480e8398a5b1b950c3e52a5a3d9cae256b5ddf255f0a97ac82debadf2457bab7",
+    "original_report": "d0f30b9000e15b74d48cc1e5fc8f3ba02a7fcdc2397f04ee6f9c117b2967c11b"
+  },
+  "design": {
+    "model": "Published Hotpot-trained RLCR, frozen candidates and grades",
+    "fit_questions": 2160,
+    "test_questions": 2161,
+    "threshold_source": "All five cutoffs from the existing four-condition replay",
+    "utility": "Answer earns z minus t; withholding earns zero. Every policy faces the same t.",
+    "prevalence_forecast": 0.12008329477093937,
+    "scope": "Illustrative externally assigned payoff scenarios, with no measured user cutoff or satisfaction.",
+    "bootstrap": "2000 paired question draws, conditional on the fitted forecasts and fixed cutoffs",
+    "multiplicity": "Intervals are descriptive, pointwise, and unadjusted for threshold comparisons."
+  },
+  "proper_scores": {
+    "raw": {
+      "brier": 0.2437089310504396,
+      "log_loss": 0.6869085566262311,
+      "mean_confidence": 0.4617769551133734,
+      "fraction_correct": 0.12216566404442387
+    },
+    "calibrated": {
+      "brier": 0.10633266934793599,
+      "log_loss": 0.3665008125766825,
+      "mean_confidence": 0.12171352534680509,
+      "fraction_correct": 0.12216566404442387
+    },
+    "constant_reference": {
+      "brier": 0.10724555083479999,
+      "log_loss": 0.37123825076618194,
+      "mean_confidence": 0.12008329477093937,
+      "fraction_correct": 0.12216566404442387
+    }
+  },
+  "calibrated_minus_proper_score_comparison": {
+    "raw": {
+      "n": 2161,
+      "brier": {
+        "difference": -0.13737626170250364,
+        "ci95": [
+          -0.1495480478044571,
+          -0.12604537457190815
+        ]
+      },
+      "log_loss": {
+        "difference": -0.32040774404956185,
+        "ci95": [
+          -0.35060410340433046,
+          -0.29168519475372967
+        ]
+      }
+    },
+    "prevalence": {
+      "n": 2161,
+      "brier": {
+        "difference": -0.0009128814868640058,
+        "ci95": [
+          -0.0022138216007938725,
+          0.0005458528692611713
+        ]
+      },
+      "log_loss": {
+        "difference": -0.004737438189499447,
+        "ci95": [
+          -0.010408557784229847,
+          0.0015329568958502
+        ]
+      }
+    }
+  },
+  "fixed_thresholds": {
+    "0.10": {
+      "policies": {
+        "raw": {
+          "n": 2161,
+          "displayed": 2160,
+          "judged_correct": 264,
+          "judged_noncorrect": 1896,
+          "coverage": 0.999537251272559,
+          "mean_net_utility": 0.022211938917167977
+        },
+        "calibrated": {
+          "n": 2161,
+          "displayed": 1385,
+          "judged_correct": 203,
+          "judged_noncorrect": 1182,
+          "coverage": 0.6409069875057843,
+          "mean_net_utility": 0.02984729291994447
+        },
+        "prevalence": {
+          "n": 2161,
+          "displayed": 2161,
+          "judged_correct": 264,
+          "judged_noncorrect": 1897,
+          "coverage": 1.0,
+          "mean_net_utility": 0.02216566404442387
+        }
+      },
+      "calibrated_minus": {
+        "raw": {
+          "difference": 0.007635354002776494,
+          "question_bootstrap_95": [
+            0.0011105969458583998,
+            0.014113836186950487
+          ]
+        },
+        "prevalence": {
+          "difference": 0.007681628875520593,
+          "question_bootstrap_95": [
+            0.0011105969458583998,
+            0.014206385932438687
+          ]
+        }
+      }
+    },
+    "0.25": {
+      "policies": {
+        "raw": {
+          "n": 2161,
+          "displayed": 2015,
+          "judged_correct": 253,
+          "judged_noncorrect": 1762,
+          "coverage": 0.9324386857936141,
+          "mean_net_utility": -0.11603424340583063
+        },
+        "calibrated": {
+          "n": 2161,
+          "displayed": 1,
+          "judged_correct": 0,
+          "judged_noncorrect": 1,
+          "coverage": 0.00046274872744099955,
+          "mean_net_utility": -0.00011568718186024989
+        },
+        "prevalence": {
+          "n": 2161,
+          "displayed": 0,
+          "judged_correct": 0,
+          "judged_noncorrect": 0,
+          "coverage": 0.0,
+          "mean_net_utility": 0.0
+        }
+      },
+      "calibrated_minus": {
+        "raw": {
+          "difference": 0.11591855622397039,
+          "question_bootstrap_95": [
+            0.10342434058306339,
+            0.12875983341045813
+          ]
+        },
+        "prevalence": {
+          "difference": -0.00011568718186024989,
+          "question_bootstrap_95": [
+            -0.00034706154558074965,
+            0.0
+          ]
+        }
+      }
+    },
+    "0.50": {
+      "policies": {
+        "raw": {
+          "n": 2161,
+          "displayed": 1096,
+          "judged_correct": 170,
+          "judged_noncorrect": 926,
+          "coverage": 0.5071726052753355,
+          "mean_net_utility": -0.17491901897269782
+        },
+        "calibrated": {
+          "n": 2161,
+          "displayed": 1,
+          "judged_correct": 0,
+          "judged_noncorrect": 1,
+          "coverage": 0.00046274872744099955,
+          "mean_net_utility": -0.00023137436372049977
+        },
+        "prevalence": {
+          "n": 2161,
+          "displayed": 0,
+          "judged_correct": 0,
+          "judged_noncorrect": 0,
+          "coverage": 0.0,
+          "mean_net_utility": 0.0
+        }
+      },
+      "calibrated_minus": {
+        "raw": {
+          "difference": 0.17468764460897732,
+          "question_bootstrap_95": [
+            0.16219342896807035,
+            0.18764460897732532
+          ]
+        },
+        "prevalence": {
+          "difference": -0.00023137436372049977,
+          "question_bootstrap_95": [
+            -0.0006941230911614993,
+            0.0
+          ]
+        }
+      }
+    },
+    "0.75": {
+      "policies": {
+        "raw": {
+          "n": 2161,
+          "displayed": 175,
+          "judged_correct": 29,
+          "judged_noncorrect": 146,
+          "coverage": 0.08098102730217492,
+          "mean_net_utility": -0.0473160573808422
+        },
+        "calibrated": {
+          "n": 2161,
+          "displayed": 1,
+          "judged_correct": 0,
+          "judged_noncorrect": 1,
+          "coverage": 0.00046274872744099955,
+          "mean_net_utility": -0.00034706154558074965
+        },
+        "prevalence": {
+          "n": 2161,
+          "displayed": 0,
+          "judged_correct": 0,
+          "judged_noncorrect": 0,
+          "coverage": 0.0,
+          "mean_net_utility": 0.0
+        }
+      },
+      "calibrated_minus": {
+        "raw": {
+          "difference": 0.04696899583526145,
+          "question_bootstrap_95": [
+            0.03921795465062471,
+            0.054835724201758446
+          ]
+        },
+        "prevalence": {
+          "difference": -0.00034706154558074965,
+          "question_bootstrap_95": [
+            -0.0010411846367422489,
+            0.0
+          ]
+        }
+      }
+    },
+    "0.90": {
+      "policies": {
+        "raw": {
+          "n": 2161,
+          "displayed": 1,
+          "judged_correct": 0,
+          "judged_noncorrect": 1,
+          "coverage": 0.00046274872744099955,
+          "mean_net_utility": -0.00041647385469689957
+        },
+        "calibrated": {
+          "n": 2161,
+          "displayed": 1,
+          "judged_correct": 0,
+          "judged_noncorrect": 1,
+          "coverage": 0.00046274872744099955,
+          "mean_net_utility": -0.00041647385469689957
+        },
+        "prevalence": {
+          "n": 2161,
+          "displayed": 0,
+          "judged_correct": 0,
+          "judged_noncorrect": 0,
+          "coverage": 0.0,
+          "mean_net_utility": 0.0
+        }
+      },
+      "calibrated_minus": {
+        "raw": {
+          "difference": 0.0,
+          "question_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "prevalence": {
+          "difference": -0.00041647385469689957,
+          "question_bootstrap_95": [
+            -0.0012494215640906988,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

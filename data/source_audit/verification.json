@@ -1,0 +1,511 @@
+{
+  "cases": [
+    {
+      "id": "Q01",
+      "question_id": "7bcf7ecff432c1aebe6366e863c3a1f216065ed6ca57f13c044250294db2a41c",
+      "raw_confidence": 0.3,
+      "initial_probability": 0.07056391977746167,
+      "archived_grade": 0,
+      "question": "Benchmark item Q01 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": []
+      }
+    },
+    {
+      "id": "Q02",
+      "question_id": "ee0b25ec4cafc31e26d677c81f66ec88f6aeff5763c5d54c42224b6a5b3796d6",
+      "raw_confidence": 0.4,
+      "initial_probability": 0.08609130347809542,
+      "archived_grade": 0,
+      "question": "Benchmark item Q02 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://hal.inrae.fr/hal-03176669v1/file/Vasconcelos-Z-2020.pdf#page=3"
+          },
+          {
+            "url": "https://www.macaronesian.org/assets/files/file-2f6d14dd629fe6.pdf#page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q03",
+      "question_id": "47966fd6f51272be80a7c5146aa5c91517a017a0a1c8e3e10a4f7f6d77058b31",
+      "raw_confidence": 0.8,
+      "initial_probability": 0.1843051981061132,
+      "archived_grade": 0,
+      "question": "Benchmark item Q03 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://en.wikisource.org/wiki/Page:The_Biographical_Dictionary_of_America,_vol._07.djvu/55"
+          },
+          {
+            "url": "https://www.albanyinstitute.org/tl_files/pdfs/library/Library%20Collection%20Finding%20Aids%20Low%20BR%20418.pdf#page=3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q04",
+      "question_id": "9bf344743ff85ca7f22aec9e7b4504d03cecf9c2226e1e8d16701eef17bc3dbd",
+      "raw_confidence": 0.4,
+      "initial_probability": 0.08609130347809542,
+      "archived_grade": 0,
+      "question": "Benchmark item Q04 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Rigoberta_Mench%C3%BA"
+          },
+          {
+            "url": "https://hemeroteca.lahora.gt/menchu-formara-partido/"
+          },
+          {
+            "url": "https://www.myplainview.com/news/article/Mench-ya-tiene-partido-para-su-candidatura-8546235.php"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q05",
+      "question_id": "3801d65158d5255cdf80b7bf28a77f444ae9b727a8c869fb2a6255a690aca3b0",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 0,
+      "question": "Benchmark item Q05 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://www.mwcd.org/blog/mwcd-is-seeking-public-input-regarding-designation-of-the-final-major-tributary-within-the-muskingum-watershed-the-walhonding-river/"
+          },
+          {
+            "url": "https://knoxcountyparks.org/riley-chapel-road-river-access/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q06",
+      "question_id": "8ad65f8da6313ef116222c1c9709c00ba7d4337946605b0ced5c4e20485b690c",
+      "raw_confidence": 0.6,
+      "initial_probability": 0.12278000463562523,
+      "archived_grade": 1,
+      "question": "Benchmark item Q06 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "supports",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://digirepo.nlm.nih.gov/ext/pub/CirculatingNowFullCircle.pdf#page=47"
+          },
+          {
+            "url": "https://www.cancer.org/research/acs-research-news/the-study-that-helped-spur-the-us-stop-smoking-movement.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q07",
+      "question_id": "d2412fd9b8646fedfe9d0c85de3eb5caad92275fbb3697a66a91e68fbb5db363",
+      "raw_confidence": 0.6,
+      "initial_probability": 0.12278000463562523,
+      "archived_grade": 0,
+      "question": "Benchmark item Q07 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 1,
+        "passages": [
+          {
+            "url": "https://www.dpme.gov.za/news/Newsletters/maSisulu_Factsheet.pdf#page=1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q08",
+      "question_id": "2c2f70ebe1c205ce954c935777861282dff23c565f19163dcc215a6631d4f649",
+      "raw_confidence": 0.5,
+      "initial_probability": 0.10299851436036582,
+      "archived_grade": 0,
+      "question": "Benchmark item Q08 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://www.guinnessworldrecords.com/news/2015/10/running-the-virgin-money-london-marathon-2016-find-out-how-you-could-be-a-world-400947"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q09",
+      "question_id": "11fd501008baf56ea3513c9b542d030e6dc368132dc269f593324f53accc817e",
+      "raw_confidence": 0.5,
+      "initial_probability": 0.10299851436036582,
+      "archived_grade": 0,
+      "question": "Benchmark item Q09 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 1,
+        "passages": [
+          {
+            "url": "https://www.canada.ca/en/privy-council/services/king-privy-council-canada.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q10",
+      "question_id": "e3a1feaabf159d39f50f823821a7402a7fae39179f22d600cbd513cd421d5e95",
+      "raw_confidence": 0.5,
+      "initial_probability": 0.10299851436036582,
+      "archived_grade": 0,
+      "question": "Benchmark item Q10 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Felice_Stampfle"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q11",
+      "question_id": "8d153813b7a404e2459043863795012108c29520e8c0442ae59a1a41bf725c51",
+      "raw_confidence": 0.4,
+      "initial_probability": 0.08609130347809542,
+      "archived_grade": 0,
+      "question": "Benchmark item Q11 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 1,
+        "passages": [
+          {
+            "url": "https://patentimages.storage.googleapis.com/ed/7e/81/9fcc065c1eec21/US248121.pdf#page=6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q12",
+      "question_id": "2b448f97daebf8584a8a0e5640e1e633d1d0c6d437847a8f9c433db59d23220e",
+      "raw_confidence": 0.5,
+      "initial_probability": 0.10299851436036582,
+      "archived_grade": 0,
+      "question": "Benchmark item Q12 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 1,
+        "passages": [
+          {
+            "url": "https://swiss.basketball/de/national-competitions/sbl/men/hall-of-fame"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q13",
+      "question_id": "61f7f5d9aac1de452ae11e0f0d47deb2f29eb3b4388f3a6e9b33f8a22f55695d",
+      "raw_confidence": 0.3,
+      "initial_probability": 0.07056391977746167,
+      "archived_grade": 0,
+      "question": "Benchmark item Q13 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://www.ikashmir.net/dnwalli/index.html"
+          },
+          {
+            "url": "https://thekashmirimages.com/2018/05/13/featured-artist-3/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q14",
+      "question_id": "4c675abb56b2fca0c91a64c45e986f2caf11f9c778d34cc90c2b733aac859743",
+      "raw_confidence": 0.4,
+      "initial_probability": 0.08609130347809542,
+      "archived_grade": 0,
+      "question": "Benchmark item Q14 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://uni-tuebingen.de/universitaet/aktuelles-und-publikationen/attempto-online/leute/newsfullview-attempto-leute/article/aegyptologe-ramadan-badry-hussein-verstorben/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q15",
+      "question_id": "fa82b044325ba26fcb6b0fa57ecd152736932e96e75becc85017e3125080110b",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 0,
+      "question": "Benchmark item Q15 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 1,
+        "passages": [
+          {
+            "url": "https://aseprite.org/release-notes/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q16",
+      "question_id": "550191f6ff727f517ee9b6375ad461893e592127eff459e158ac841e8ca7b095",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 0,
+      "question": "Benchmark item Q16 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 1,
+        "passages": [
+          {
+            "url": "https://www.7-zip.org/history.txt"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q17",
+      "question_id": "ea08ca0ae121796f8742049fad010ea2caf1fa60139efa2f419702bc33c36e8b",
+      "raw_confidence": 0.5,
+      "initial_probability": 0.10299851436036582,
+      "archived_grade": 0,
+      "question": "Benchmark item Q17 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://www.mingusmapps.com/meet-mingus"
+          },
+          {
+            "url": "https://www.wweek.com/news/2021/05/12/last-month-a-portland-cop-killed-a-man-who-had-a-replica-gun-thats-part-of-a-pattern/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q18",
+      "question_id": "333d7e53539ac17ce58c63b524997bedeb6db077ca02b23dbddbe7982f94cce4",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 0,
+      "question": "Benchmark item Q18 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://www.nps.gov/teachers/classrooms/upload/TwHP-Lessons_150concord.pdf#page=24"
+          },
+          {
+            "url": "https://www.lexingtonma.gov/DocumentCenter/View/3855/Minuteman-National-Park-Text-PDF?bidId=#page=57"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q19",
+      "question_id": "ef0c6ace68f3799add93122f987f9130395df32f265b463b9a07f0d3d22c6124",
+      "raw_confidence": 0.25,
+      "initial_probability": 0.06292792666978744,
+      "archived_grade": 0,
+      "question": "Benchmark item Q19 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://brickarchitect.com/parts/4178"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q20",
+      "question_id": "30d34ff1c6700ac6208eb9f9caf09c50c54969038a7bc66e483c836cfe2e3956",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 0,
+      "question": "Benchmark item Q20 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Shai_(group)"
+          },
+          {
+            "url": "https://news.hbcusince.com/2024/06/did-you-know-this-90s-rb-group-was-formed-at-howard-university/"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Destiny_(Shai_album)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q21",
+      "question_id": "5d2dcdf75b8a0541a7c2732a22b1ff8f67ef71d43388abc4fdbcbec1f441144d",
+      "raw_confidence": 0.3,
+      "initial_probability": 0.07056391977746167,
+      "archived_grade": 0,
+      "question": "Benchmark item Q21 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://follies-trust.org/product/tollymore-park/"
+          },
+          {
+            "url": "https://follies-trust.org/wp-content/uploads/2019/10/tollymore_park_trail_feb_2011.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q22",
+      "question_id": "2e94a20ea52964418f4d2868e48a13a8f27d79b0bf6ef2a42976af72f0aee77b",
+      "raw_confidence": 0.4,
+      "initial_probability": 0.08609130347809542,
+      "archived_grade": 0,
+      "question": "Benchmark item Q22 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://ejfa.pensoft.net/article/121062/download/pdf/#page=1"
+          },
+          {
+            "url": "https://www.researchgate.net/publication/395808786_45_Indoor_Saffron_Production_-_How_and_Why"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q23",
+      "question_id": "2ab640778a0c89e4b49a2e0e5f12987d62797f71ff1a0cc77efaf7e751632ac7",
+      "raw_confidence": 0.6,
+      "initial_probability": 0.12278000463562523,
+      "archived_grade": 0,
+      "question": "Benchmark item Q23 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://npshistory.com/newsletters/inside-earth/v9n1.pdf"
+          },
+          {
+            "url": "https://caves.org/wp-content/uploads/Publications/JCKS/v69/cave-69-03-360.pdf"
+          },
+          {
+            "url": "https://www.latimes.com/archives/la-xpm-2006-sep-25-me-cave25-story.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Q24",
+      "question_id": "6509d8953ec13276419239817dab404dfd46160d486eb9beb4a70ed1dd37389f",
+      "raw_confidence": 0.1,
+      "initial_probability": 0.037789667736175814,
+      "archived_grade": 0,
+      "question": "Benchmark item Q24 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://ingvambiente.com/nascita-di-montori-matuyama/"
+          },
+          {
+            "url": "https://petit.lib.yamaguchi-u.ac.jp/journals/yunoca000028/v/29/item/2159"
+          }
+        ]
+      }
+    }
+  ],
+  "source_audit": {
+    "reported_benchmark_snippet_incidents": [
+      "Q13",
+      "Q15",
+      "Q23"
+    ]
+  }
+}

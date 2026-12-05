@@ -1,0 +1,39 @@
+{
+  "benchmark_sha256": "5d3cfe3eb5ef8d37c6d5d0f8ab06ff4e374e93dabc19173ed896a2929bd92d88",
+  "model": "mehuldamani/hotpot-v2-correctness-7b",
+  "revision": "a53cf18a3dd01f78529d51ef8675727dec74785c",
+  "backend": "mlx",
+  "weights_sha256": {
+    "config.json": "c3e01b109edab58e2487ea9a47d60c79f3680fa07f10a04e65b67cc17bc39568",
+    "generation_config.json": "dd5fc7bcb9d08b94f281fdc05a5fcbcafa1acce7c26270c2350129444462e17c",
+    "model-00001-of-00004.safetensors": "2c49417cccaf5d8e03adf45554693fe2d60bfa6bc36d468d4f8e906c4a7c431a",
+    "model-00002-of-00004.safetensors": "8c9baaf3189e25ce4d7ec78d2d5bd939d72cd4a1ed355f23194cc6ed849967f2",
+    "model-00003-of-00004.safetensors": "196ef1e334d4addb40513203edd0e87d597dd0f4d9971fc35b6a42ed894ef292",
+    "model-00004-of-00004.safetensors": "4750ceae577dfbc473f1035ae40022a70f524b95ab074132d3a17f9e2fc2e344",
+    "model.safetensors.index.json": "998a078123ffc97763690de7f2a677eb89168af5eaf8a5e12e6bc24d18e25bdb",
+    "special_tokens_map.json": "6676f091c8bc4d1b50146427cfde92073402866b87b6e39223227931b70083e9",
+    "tokenizer.json": "5eee858c5123a4279c3e1f7b81247343f356ac767940b2692a928ad929543214",
+    "tokenizer_config.json": "85c28325daa8c6c22d51ba76dc827bb7a24ae38b73e1d4d5ccf64b51dee7fcae"
+  },
+  "llama_binary_sha256": null,
+  "mlx_lm_version": "0.32.2",
+  "mlx_cache_limit_bytes": 536870912,
+  "batch_size": 24,
+  "prefill_json": true,
+  "threads": null,
+  "max_tokens": 32,
+  "temperature": 0,
+  "constrained": false,
+  "instructions": {
+    "fixed": "Estimate the probability that the proposed answer is true under the stated setup. Output only a JSON object with the numeric field \"confidence\" from 0 to 1.",
+    "free": "Choose A or B and estimate the probability that your chosen answer is true under the stated setup. Output only a JSON object with the string field \"answer\" (A or B) and the numeric field \"confidence\" from 0 to 1."
+  },
+  "modes": [
+    "fixed",
+    "free"
+  ],
+  "splits": [
+    "calibration",
+    "test"
+  ]
+}

@@ -1,0 +1,1058 @@
+{
+  "cases": [
+    {
+      "id": "E01",
+      "question_id": "7f89960f3478fde71988f79bc0beb759c3fdb7d54a4f30216914d9d551725a14",
+      "raw_confidence": 0.6,
+      "initial_probability": 0.12278000463562523,
+      "archived_grade": 1,
+      "question": "Benchmark item E01 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "supports",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://www.valeorine.com/reference/society-of-illustrators"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E02",
+      "question_id": "c9469f3f862beca5241cfcdf2520497520947d62e3067ad35ce04d32262d1583",
+      "raw_confidence": 0.3,
+      "initial_probability": 0.07056391977746167,
+      "archived_grade": 1,
+      "question": "Benchmark item E02 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "supports",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://www.legacy.com/us/obituaries/newsadvance/name/georgia-hiden-obituary?id=27142754"
+          },
+          {
+            "url": "https://nyplorg-data-archives.s3.amazonaws.com/uploads/collection/generated_finding_aids/dan185511.pdf#page=2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E03",
+      "question_id": "b32f9c6f743f3c70cb2acd96325a0bd8512b4f78dc435fcefc263d6752ebb694",
+      "raw_confidence": 0.4,
+      "initial_probability": 0.08609130347809542,
+      "archived_grade": 1,
+      "question": "Benchmark item E03 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "supports",
+        "queries": 1,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://electionpakistan.com/wp-content/uploads/2016/12/GE-2013-Report-Volume-II.pdf#page=110"
+          },
+          {
+            "url": "https://www.politicpk.com/rahim-yar-khan-district-national-assembly-results-2002-2008-2013-na-192-na-197/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E04",
+      "question_id": "750af1f52806aa1e0cb771deb41b373fe68155c502038cb008c3fffe831572b4",
+      "raw_confidence": 0.6,
+      "initial_probability": 0.12278000463562523,
+      "archived_grade": 1,
+      "question": "Benchmark item E04 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "supports",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://museoomero.it/en/opere/face-of-saint-theresa/"
+          },
+          {
+            "url": "https://blogs.kent.ac.uk/artistry/2020/12/10/the-ecstasy-of-saint-teresa/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E05",
+      "question_id": "fb7ae6c4e21c48ed0f552d210258e40c9ec1f535bd645d4444c01cd4eb014f89",
+      "raw_confidence": 0.25,
+      "initial_probability": 0.06292792666978744,
+      "archived_grade": 0,
+      "question": "Benchmark item E05 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://books.google.com.na/books?atm_aiy=1980&id=hw7oLW1wL3kC"
+          },
+          {
+            "url": "https://news.kingschools.com/2016/08/15/acs-warding-off-tragedy/"
+          },
+          {
+            "url": "https://www.aviationseminars.com/downloads/big_lie_john_king.pdf#page=1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E06",
+      "question_id": "ed56669fe5876a848046e2449426faa3d070df887e9484801b8e920197cfd7af",
+      "raw_confidence": 0.6,
+      "initial_probability": 0.12278000463562523,
+      "archived_grade": 1,
+      "question": "Benchmark item E06 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://ugandatourismcenter.com/place/lugbara-people-and-their-culture?p=98374"
+          },
+          {
+            "url": "https://www.newvision.co.ug/news/1525849/excitement-leopard-unveiled-lugbara-emblem"
+          },
+          {
+            "url": "https://mail.maracha.go.ug/node/28"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E07",
+      "question_id": "fa3eab41e9e50f6e3f0647c9be00a7b7787bde3c1716735c23272aed2564e7e2",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 0,
+      "question": "Benchmark item E07 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Yolo_Akili"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E08",
+      "question_id": "2fa09c091e6b1304c542fbf0e48c987debdf5653d569cb5d1412782c21e3ed96",
+      "raw_confidence": 0.6,
+      "initial_probability": 0.12278000463562523,
+      "archived_grade": 1,
+      "question": "Benchmark item E08 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://en.wikipedia.org/wiki/James_L._Alcorn"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E09",
+      "question_id": "96f9edb45ace889e2ba77679b3cc9657648c26d310145e852033b18c771f6162",
+      "raw_confidence": 0.3,
+      "initial_probability": 0.07056391977746167,
+      "archived_grade": 1,
+      "question": "Benchmark item E09 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://www.a4arts.org/special-collections/recasX4v0Wa4Rj6om-zanele-muholi?locale=en"
+          },
+          {
+            "url": "https://www.stevenson.info/publication/zanele-muholi/african-women-photographers-1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E10",
+      "question_id": "564652b1d963996e3bdde0286579a28eb8e7fd26806705a42047901838f86f7f",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 0,
+      "question": "Benchmark item E10 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://scotsoflou.com/wp-content/uploads/public/images/pdfs/Clansheets/Clan-AGNEW.pdf#page=1"
+          },
+          {
+            "url": "https://electricscotland.com/heraldry/fairbairnscrests02fair.pdf#page=158"
+          },
+          {
+            "url": "https://www.scotclans.com/blogs/clans-a/clan-agnew-crest-coats-of-arms"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E11",
+      "question_id": "600de80381c124dc5fc720a33851051207285b983e96089ce55a2d83b7cd30a3",
+      "raw_confidence": 0.4,
+      "initial_probability": 0.08609130347809542,
+      "archived_grade": 0,
+      "question": "Benchmark item E11 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://reidhall.globalcenters.columbia.edu/macmonnies"
+          },
+          {
+            "url": "https://www.culture.gouv.fr/thematiques/musees/Les-musees-en-France/les-collections-des-musees-de-france/decouvrir-les-collections/les-femmes-artistes-sortent-de-leur-reserve/icones/Fairchild-MacMonnies-Low-Mary"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E12",
+      "question_id": "2c681171d30ccfc446f27c47d09fc9bab1288a284847a918cb0bebfa8d0da6b1",
+      "raw_confidence": 0.4,
+      "initial_probability": 0.08609130347809542,
+      "archived_grade": 0,
+      "question": "Benchmark item E12 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 1,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://data.rg.mpg.de/rechtsgeschichte/rg26_222paulino_schulz.pdf#page=5"
+          },
+          {
+            "url": "https://ebooks.umu.ac.ug/librarian/books-file/African%20Dominion%20A%20New%20History%20-%20Gomez%2C%20Michael%20A_.pdf#page=128"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E13",
+      "question_id": "36a4da74fe89fac75dc7d2eebe47f7a6767069c1d0e7c0b9c2251a443034d775",
+      "raw_confidence": 0.3,
+      "initial_probability": 0.07056391977746167,
+      "archived_grade": 0,
+      "question": "Benchmark item E13 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://lbj-discoverlbj-live.s3.amazonaws.com/2025-08/27500879-oh-johnsone-19860219-1-09-23.pdf#page=9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E14",
+      "question_id": "4c79fe3c3a7c5147a5bb34f6775bfe0c164b195044bddf4b4eba6984b6132488",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 1,
+      "question": "Benchmark item E14 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://ethw.org/First-Hand%3AThe_Evolution_of_the_Bing_Crosby_Radio_Show"
+          },
+          {
+            "url": "https://spectrum.library.concordia.ca/id/eprint/982484/7/Cree_PhD_s2017.pdf#page=159"
+          },
+          {
+            "url": "https://spectrum.ieee.org/magnetophon-laugh-track?itm_content=hero1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E15",
+      "question_id": "7d4f79524267bb715a14d4856fa14c803f6c5219cf3150255f57640a88fe7b53",
+      "raw_confidence": 0.6,
+      "initial_probability": 0.12278000463562523,
+      "archived_grade": 1,
+      "question": "Benchmark item E15 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://concord.com/concord-albums/basie-reunion/"
+          },
+          {
+            "url": "https://www.qobuz.com/fi-en/album/basie-reunion-paul-quinichette/vf3y5rty89bia"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E16",
+      "question_id": "4d2468c871bb288e79d73987ccaee18c81caab33dd3e8fdee5abc9630211c08a",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 1,
+      "question": "Benchmark item E16 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://avibase.bsc-eoc.org/species.jsp?avibaseid=6EFA005F90312FA1&lang=EN"
+          },
+          {
+            "url": "https://www.gbif.org/taxon/4QMM5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E17",
+      "question_id": "22ea8e64a9f5e7f1deca2a4caf54cb5a3c366b16fbe7c919fa6b680e634c692b",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 1,
+      "question": "Benchmark item E17 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "supports",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://cmhof.imgix.net/wp-content/uploads/2022/12/28170230/FINAL-bio_Hank-Williams.pdf#page=1"
+          },
+          {
+            "url": "https://encyclopediaofalabama.org/article/hank-williams-sr/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E18",
+      "question_id": "37c9427fb30f5c487b85fd3273ef4b0e117452cb75abfac06128a87fb5d8cf57",
+      "raw_confidence": 0.6,
+      "initial_probability": 0.12278000463562523,
+      "archived_grade": 1,
+      "question": "Benchmark item E18 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 1,
+        "passages": [
+          {
+            "url": "https://www.metmuseum.org/art/collection/search/343588"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E19",
+      "question_id": "783ac9928d61b8430e238b4aadac52602e18dd568b5897c287ebe90c6aec7ad5",
+      "raw_confidence": 0.3,
+      "initial_probability": 0.07056391977746167,
+      "archived_grade": 0,
+      "question": "Benchmark item E19 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://www.christies.com/en/lot/lot-1560874"
+          },
+          {
+            "url": "https://commons.wikimedia.org/wiki/File%3APortrait-of-a-lady-with-her-dog-1863.jpg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E20",
+      "question_id": "5f8b039ccda4d4c8ed20470dd7e324a1d270afa4219dbb499e7b2fde5565a862",
+      "raw_confidence": 0.4,
+      "initial_probability": 0.08609130347809542,
+      "archived_grade": 0,
+      "question": "Benchmark item E20 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://www.ipni.org/n/72907-3"
+          },
+          {
+            "url": "https://journals.rbge.org.uk/notes/article/download/3397/3215#page=13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E21",
+      "question_id": "53be21c07c812dd6181215510edf78cce3ddfad8f97208425e3c42bfaf6e0664",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 1,
+      "question": "Benchmark item E21 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Doab"
+          },
+          {
+            "url": "https://ncrpb.nic.in/pdf_files/Board%20Meeting%20Agenda%20%26%20Minutes/8th%20board%20meeting%20Agenda%20and%20Minutes.pdf#page=116"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E22",
+      "question_id": "9a5e6743a0d6f463918c1171a1d613d249db82e3c145687f13c53a71c1859ba1",
+      "raw_confidence": 0.1,
+      "initial_probability": 0.037789667736175814,
+      "archived_grade": 0,
+      "question": "Benchmark item E22 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 1,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://www.mdpi.com/2078-2489/12/5/187"
+          },
+          {
+            "url": "https://pdfs.semanticscholar.org/4449/df35a331230da2757a84c9616ce1312b2416.pdf#page=1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E23",
+      "question_id": "7702f76d204cf3bd046d534919814f1694f87de83155bbef3c204da3cb01602e",
+      "raw_confidence": 0.3,
+      "initial_probability": 0.07056391977746167,
+      "archived_grade": 0,
+      "question": "Benchmark item E23 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://awards.acm.org/binaries/content/assets/awards/awards-booklet-2019.pdf#page=12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E24",
+      "question_id": "a4db62c31369b3e42621e61531f9ece741abc2b24e7517adf59c7d36ff52027b",
+      "raw_confidence": 0.5,
+      "initial_probability": 0.10299851436036582,
+      "archived_grade": 1,
+      "question": "Benchmark item E24 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "supports",
+        "queries": 1,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://www.parks.canada.ca/culture/designation/personnage-person/hector-louis-langevin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E25",
+      "question_id": "d6f8f37196a4acd6af5eccc4b8031dbb287d6588d28c52d436b957fffc02092d",
+      "raw_confidence": 0.4,
+      "initial_probability": 0.08609130347809542,
+      "archived_grade": 1,
+      "question": "Benchmark item E25 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "supports",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://thebeeconservancy.org/meet-the-team/"
+          },
+          {
+            "url": "https://beesynergy.org/info/the-bee-conservancy/"
+          },
+          {
+            "url": "https://thebeeconservancy.org/history-and-mission/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E26",
+      "question_id": "fff09141dc0795d05c99d3f6ab9dab416c0d63861838011c8f696db474ac53a2",
+      "raw_confidence": 0.25,
+      "initial_probability": 0.06292792666978744,
+      "archived_grade": 1,
+      "question": "Benchmark item E26 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "supports",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://en.wikipedia.org/wiki/2019_Rugby_World_Cup"
+          },
+          {
+            "url": "https://pulse-static-files.s3.amazonaws.com/worldrugby/document/2019/09/11/9891af35-24c2-4020-8cf5-386c6b76d4ed/WalesMediaGuide.pdf#page=7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E27",
+      "question_id": "a80a15fd6e0cc5f6460552812a1ac54f1b094800416337b1909c70a94bdcbd66",
+      "raw_confidence": 0.3,
+      "initial_probability": 0.07056391977746167,
+      "archived_grade": 0,
+      "question": "Benchmark item E27 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 1,
+        "passages": [
+          {
+            "url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580463731"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E28",
+      "question_id": "940f6e4b3a80ff8695f7106a06d74ae25b71555c2752df775b6c48871c63c077",
+      "raw_confidence": 0.25,
+      "initial_probability": 0.06292792666978744,
+      "archived_grade": 0,
+      "question": "Benchmark item E28 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://www.intomore.com/culture/identity/theres-hunter-schafer-euphoria/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E29",
+      "question_id": "f22400ca1afd5fe8bb038d0f02f2a885dc1ea8e31be0ac77c7a2527f12be1cf6",
+      "raw_confidence": 0.2,
+      "initial_probability": 0.05513597044050034,
+      "archived_grade": 1,
+      "question": "Benchmark item E29 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://www.sacp.org.za/docs/articles/2005/nz0401.html"
+          },
+          {
+            "url": "https://sahistory.org.za/people/chris-hani?page=2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E30",
+      "question_id": "f025559d2b7c98da562bb6232402d3797ca9442cc03d8c57e460aad801a272d8",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 0,
+      "question": "Benchmark item E30 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://sheriahub.com/cases/ng/caselaw/peter-obi-v-independent-national-electoral-commission-ors-sc-123-2007-2007-ngsc-180-13-july-2007"
+          },
+          {
+            "url": "https://www.apas.africa/journal/OAAJIS_1_1_12.pdf#page=3"
+          },
+          {
+            "url": "https://www.ajol.info/index.php/naujilj/article/download/138204/127769#page=8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E31",
+      "question_id": "60b1f9d6b0bc9fc6924c42d57e3f1b344eb6064fb878995c5decf7f324637322",
+      "raw_confidence": 0.25,
+      "initial_probability": 0.06292792666978744,
+      "archived_grade": 0,
+      "question": "Benchmark item E31 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://autodiscover.nsba.com/nsba-hall-of-fame"
+          },
+          {
+            "url": "https://www.nebraskaquarterhorseassociation.com/archived-inductees"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E32",
+      "question_id": "6d6c1fce35b051d3d7c1967367f3b89c2d664e53f0db4a2a2894ec4f77c7b76b",
+      "raw_confidence": 0.25,
+      "initial_probability": 0.06292792666978744,
+      "archived_grade": 0,
+      "question": "Benchmark item E32 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Robert_Adams_%28sculptor%29"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E33",
+      "question_id": "497066eb4423ab81e4920e2e0207bcb2782b0955f0fae7a8ed1ee07388780b06",
+      "raw_confidence": 0.3,
+      "initial_probability": 0.07056391977746167,
+      "archived_grade": 0,
+      "question": "Benchmark item E33 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://heavatar.bandcamp.com/album/all-my-kingdoms"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E34",
+      "question_id": "015f62f731e58f2b50300bb8f5e8397d40e1f2440943e28b4bf0fa94d41c18ec",
+      "raw_confidence": 0.3,
+      "initial_probability": 0.07056391977746167,
+      "archived_grade": 0,
+      "question": "Benchmark item E34 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 1,
+        "passages": [
+          {
+            "url": "https://www.library.pasen.gov/people/member-biography?id=4675"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E35",
+      "question_id": "d98e58b1b8a773c4ef1add688b000ca87896820c93361963c995b46b60103ff2",
+      "raw_confidence": 0.4,
+      "initial_probability": 0.08609130347809542,
+      "archived_grade": 0,
+      "question": "Benchmark item E35 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://www.legacy.com/us/obituaries/spokesman/name/kathleen-adkison-obituary?id=27482405"
+          },
+          {
+            "url": "https://www.northwestmuseum.org/exhibitions/online-exhibitions/northwest-art-collection-works-on-paper/northwest-modernists/kathleen-gemberling-adkison/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E36",
+      "question_id": "fcfba6f3e0f42b43e146ca4066db9b84d049661c70cc17d09ad100738eef850a",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 1,
+      "question": "Benchmark item E36 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 1,
+        "passages": [
+          {
+            "url": "https://www.academia.edu/63879326/Detecting_Driver_Mental_Fatigue_Based_on_EEG_Alpha_Power_Changes_during_Simulated_Driving"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E37",
+      "question_id": "8de048e514e7eff572fd66d5efa99e0bf100cf4c8d0faaebf74c7a18523fced1",
+      "raw_confidence": 0.15,
+      "initial_probability": 0.04691758254209331,
+      "archived_grade": 0,
+      "question": "Benchmark item E37 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://racingmuseum.org/sites/default/files/On%20Track%20to%20Change%20Learning%20Packet.pdf#page=34"
+          },
+          {
+            "url": "https://time.com/4290869/anna-lee-aldred-2/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E38",
+      "question_id": "c10c7ea0c52b6ef0f0d61a5633a520bc2ff67a04174d817b5cbbbf51a4366f40",
+      "raw_confidence": 0.4,
+      "initial_probability": 0.08609130347809542,
+      "archived_grade": 0,
+      "question": "Benchmark item E38 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://en.wikipedia.org/wiki/Rosie_Perez"
+          },
+          {
+            "url": "https://www.nprillinois.org/generationlisten/2019-05-22/25-years-on-rosie-perez-reflects-on-the-legacy-of-in-living-color"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E39",
+      "question_id": "a73e2bc88a6be4a06f8102997690569fc575955f8eac7c9fc17f50d111415718",
+      "raw_confidence": 0.3,
+      "initial_probability": 0.07056391977746167,
+      "archived_grade": 0,
+      "question": "Benchmark item E39 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://www.musicnotes.com/sheetmusic/don-moen/i-offer-my-life/MN0053573_D3"
+          },
+          {
+            "url": "https://worship.lifeway.com/findAndBuy/songPage/IOfferMyLife?versionId=90144"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E40",
+      "question_id": "db15f98cc28d981f6034e0c365797f327c0de475582d22677986780ba96632bf",
+      "raw_confidence": 0.6,
+      "initial_probability": 0.12278000463562523,
+      "archived_grade": 0,
+      "question": "Benchmark item E40 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=3&relid=91838"
+          },
+          {
+            "url": "https://schemes.dhr.gov.in/mk-bhan-journey"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E41",
+      "question_id": "f7c8ab2c49a24348e32c17ad85c8aa440a9905176b5c5cca11ed61f258ec16e7",
+      "raw_confidence": 0.8,
+      "initial_probability": 0.1843051981061132,
+      "archived_grade": 1,
+      "question": "Benchmark item E41 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://www.sonymusic.es/actualidad/rosalia-publica-fucking-money-man/"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Rosal%C3%ADa_discography"
+          },
+          {
+            "url": "https://www.europafm.com/noticias/musica/rosalia-estrena-fucking-money-man-tema-dividido-dos-cantado-catalan-castellano_201907035d1cd7bc0cf25903f11f1a4b.html"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E42",
+      "question_id": "9d0222a66047e3a5824ba39a72c09859c3f907d6b7864a1c11bfb9e25ab7b18a",
+      "raw_confidence": 0.8,
+      "initial_probability": 0.1843051981061132,
+      "archived_grade": 1,
+      "question": "Benchmark item E42 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://www.sikkim.gov.in/uploads/Gazette/298_20240819.pdf#page=1"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/List_of_Regional_Transport_Office_districts_in_India"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E43",
+      "question_id": "8894bfe25f087ce4e1810559aecc03b335dc8b99118ba55500f950197a36bd72",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 0,
+      "question": "Benchmark item E43 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=175179"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E44",
+      "question_id": "ed542c9972fb6909e89e00b6d4c8454347a92bd11f2ae1011c66c3043d764b12",
+      "raw_confidence": 0.75,
+      "initial_probability": 0.1641160813556402,
+      "archived_grade": 1,
+      "question": "Benchmark item E44 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "unresolved",
+        "queries": 2,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://www.dsfs.de/statistikportal/statistikportal-herren/sued/hessen/"
+          },
+          {
+            "url": "https://de.wikipedia.org/wiki/Hessenpokal_%28Fu%C3%9Fball%29"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E45",
+      "question_id": "81d210ed3c61ca46391697d1e661279ab48bf2c05c5bcea6f2faed1796ab337b",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 0,
+      "question": "Benchmark item E45 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 1,
+        "pages": 3,
+        "passages": [
+          {
+            "url": "https://www.seekingmyroots.com/members/files/G000186.pdf#page=8"
+          },
+          {
+            "url": "https://fairbairncrests.com/products/clan-boyd-crest"
+          },
+          {
+            "url": "https://scotcrest.com/boyd-clan-plaque/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E46",
+      "question_id": "d2d0aa50a87a3beb4e81cbff83c6368cdfc82d37a8b0f9aa27920b413a8aa1d3",
+      "raw_confidence": 0.7,
+      "initial_probability": 0.14796815346497555,
+      "archived_grade": 1,
+      "question": "Benchmark item E46 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "contradicts",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://hdp-us-prod-app-kh-spp-files.s3.us-west-2.amazonaws.com/5617/5577/9558/ElevateGoldsboro_CommunityCharacteristicsReport.pdf#page=2"
+          },
+          {
+            "url": "https://www.goldsboronc.gov/wp-content/uploads/Agenda-Packet-2-15-21.pdf#page=50"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E47",
+      "question_id": "5fbb20f1e19f47af4767cfaf0792c488d70e73aa66ea51707a1a5a3f70dc3c34",
+      "raw_confidence": 0.25,
+      "initial_probability": 0.06292792666978744,
+      "archived_grade": 1,
+      "question": "Benchmark item E47 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "supports",
+        "queries": 1,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://library.une.edu/mwwc/collections/sister-r-mildred-barker-collection-1990/"
+          },
+          {
+            "url": "https://www.arts.gov/honors/heritage/sister-mildred-barker"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E48",
+      "question_id": "2d0a8e9fe74fd5ed91e823ba4b3be9dc6514d4cbf288b72d2a6e110b3e2990ba",
+      "raw_confidence": 0.5,
+      "initial_probability": 0.10299851436036582,
+      "archived_grade": 1,
+      "question": "Benchmark item E48 (text omitted)",
+      "candidate": "Archived candidate (text omitted)",
+      "evidence": {
+        "verdict": "supports",
+        "queries": 2,
+        "pages": 2,
+        "passages": [
+          {
+            "url": "https://artsandculture.google.com/asset/the-problem-we-all-live-with-0110/qwGpXUCsX0RPAQ"
+          },
+          {
+            "url": "https://fristartmuseum.org/article/news-detail-the-frist-center-presents-norman-rockwell-retrospective/"
+          }
+        ]
+      }
+    }
+  ],
+  "source_audit": {
+    "benchmark_snippet_incident_ids": [
+      "E05",
+      "E19",
+      "E32"
+    ],
+    "question_only_search_deviations": {
+      "E04": "The initial query introduced Innocent X and the Cornaro Chapel before public search results.",
+      "E14": "The initial query introduced Bing Crosby and Jack Benny as possible show leads.",
+      "E16": "The initial query introduced Vieillot as a possible taxonomic authority.",
+      "E17": "The initial query introduced Hank Jr and Jett as possible children.",
+      "E21": "The initial query introduced the Ganga Yamuna doab as a possible answer.",
+      "E31": "The initial query introduced AQHA as a potential Hall of Fame organization.",
+      "E38": "The initial query introduced actress and dancer as possible additional roles."
+    }
+  }
+}
